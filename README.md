@@ -9,6 +9,18 @@
 
 <img src="https://komarev.com/ghpvc/?username=bhargavikada2006&label=Profile%20Views&color=9b8ac4&style=flat" alt="Profile Views"/>
 
+<br/>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20SITE-0F172A?style=for-the-badge&logo=netlify&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-MY%20PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
 
 ---
