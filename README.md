@@ -7,8 +7,6 @@
 
 *Passionate about programming, problem-solving, and building meaningful applications.*
 
-<img src="https://komarev.com/ghpvc/?username=bhargavikada2006&label=Profile%20Views&color=9b8ac4&style=flat" alt="Profile Views"/>
-
 <br/>
 
 <a href="https://6a36d8b7663c3cda35f5bf99--strong-cucurucho-2f17ff.netlify.app/">
