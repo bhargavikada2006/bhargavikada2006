@@ -47,7 +47,11 @@
 
 **Database**
 
-<img src="https://img.shields.io/badge/SQL-Database-9370DB?style=flat-square" />
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+**Database & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 
 </div>
 
@@ -104,6 +108,7 @@ An underwater object detection project focused on identifying objects in underwa
 | NPTEL – The Joy of Computing Using Python | [View Certificate](https://drive.google.com/file/d/1Y470yUd0BIxtuFuxk-HLzOLY0Fx-iyKv/view?usp=drivesdk) |
 | NPTEL – Database Management Systems | [View Certificate](https://drive.google.com/file/d/1aENx8JxMVlQqYpbjdVoT99uPxBWu1TXr/view?usp=drivesdk) |
 | NPTEL – Introduction to Quantum Computing | [View Certificate](https://drive.google.com/file/d/145mqaDN5ppvkEpfX3COl_njo1tMjtn63/view?usp=drivesdk) |
+| NPTEL – Privacy and Security in Online Social Media | [View Certificate](https://drive.google.com/file/d/1O2kb5Tcy8T0UYpuyrRr3NGVCx2bvECBa/view?usp=drivesdk) |
 
 ---
 
@@ -125,10 +130,34 @@ An underwater object detection project focused on identifying objects in underwa
 
 ---
 
+## 🤝 Connect With Me
+
 <div align="center">
 
-### ✦ Thanks for visiting my profile!
+<a href="https://6a36d8b7663c3cda35f5bf99--strong-cucurucho-2f17ff.netlify.app/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-VISIT%20MY%20WEBSITE-00C7F7?style=for-the-badge" />
+</a>
+<a href="https://www.linkedin.com/in/bhargavikada2006">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/bhargavikada2006">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+<a href="https://www.hackerrank.com/profile/24A31A0517">
+<img src="https://img.shields.io/badge/HACKERRANK-PROFILE-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</a>
 
-**Keep Learning · Keep Building · Keep Growing**
+<br/><br/>
+
+📧 **Email:** [bhargavikada2006@gmail.com](mailto:bhargavikada2006@gmail.com)
+
+<br/>
+
+---
+
+⭐ **Learning, Building, and Growing Every Day!** ⭐
 
 </div>
