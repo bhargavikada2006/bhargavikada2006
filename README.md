@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Kada Bhargavi
+# 👋 Hi, I'm Kada Bhargavi
 
 ### Computer Science Engineering Student | Aspiring Software Developer
 
@@ -88,7 +88,10 @@ An underwater object detection project focused on identifying objects in underwa
 
 ## ✦ Internship
 
-**3-Month Internship**
+**Full Stack Web Development Internship**
+
+- Duration: 3 Months
+- Focus: Building responsive web applications and developing practical web development skills.
 
 📄 [View Internship Certificate](https://drive.google.com/file/d/1CrB7YsYrlYqOTu1Xadi9if6aSEdXbTnz/view?usp=drivesdk)
 
@@ -96,12 +99,19 @@ An underwater object detection project focused on identifying objects in underwa
 
 ## ✦ Certifications
 
-**NPTEL Certifications**
+| Certification | Certificate |
+|:---|:---:|
+| Microsoft Fabric Data Engineer Associate – DP-700 | [View Certificate](https://drive.google.com/file/d/13os_ZcNyvrXcSusObJ_fZCYUQeoz0dAP/view?usp=drivesdk) |
+| NPTEL – Programming in Java | [View Certificate](https://drive.google.com/file/d/1zDEGuS-zRQj5QcuaWGPI5at4KGWQ24j0/view?usp=drivesdk) |
+| NPTEL – The Joy of Computing Using Python | [View Certificate](https://drive.google.com/file/d/1Y470yUd0BIxtuFuxk-HLzOLY0Fx-iyKv/view?usp=drivesdk) |
+| NPTEL – Database Management Systems | [View Certificate](https://drive.google.com/file/d/1aENx8JxMVlQqYpbjdVoT99uPxBWu1TXr/view?usp=drivesdk) |
+| NPTEL – Introduction to Quantum Computing | [View Certificate](https://drive.google.com/file/d/145mqaDN5ppvkEpfX3COl_njo1tMjtn63/view?usp=drivesdk) |
 
-1. [Programming in Java](https://drive.google.com/file/d/1zDEGuS-zRQj5QcuaWGPI5at4KGWQ24j0/view?usp=drivesdk)
-2. [Programming in C](https://drive.google.com/file/d/1MsddKo4PYtJstLwI5GhQ8ZTP3mbEtNPg/view?usp=drivesdk)
-3. [The Joy of Computing using Python](https://drive.google.com/file/d/1Y470yUd0BIxtuFuxk-HLzOLY0Fx-iyKv/view?usp=drivesdk)
-4. [Database Management System](https://drive.google.com/file/d/1aENx8JxMVlQqYpbjdVoT99uPxBWu1TXr/view?usp=drivesdk)
+---
+
+## ✦ Achievements
+
+- 🥇 Secured **1st Prize in TechSprint Hackathon**, organized by GDG Pragati Engineering College, for developing an AI Resume Analyzer and Job Matcher platform.
 
 ---
 
