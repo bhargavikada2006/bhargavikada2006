@@ -11,13 +11,13 @@
 
 <br/>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://6a36d8b7663c3cda35f5bf99--strong-cucurucho-2f17ff.netlify.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20SITE-0F172A?style=for-the-badge&logo=netlify&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/bhargavikada2006">
 <img src="https://img.shields.io/badge/LINKEDIN-MY%20PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:bhargavikada2006@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
