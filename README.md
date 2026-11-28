@@ -45,10 +45,6 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js" />
 
-**Database**
-
-<img src="https://skillicons.dev/icons?i=mysql" />
-
 **Database & Tools**
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
